@@ -1,0 +1,12 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: black;
+    margin: 0;
+    padding: 20px;
+    flex-direction: row;
+}
+
+home{
+    flex-direction: row;
+    padding: 0 10px 20px;
+}

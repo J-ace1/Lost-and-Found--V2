@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About | Lost And Found</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/about.css') }}">
+</head>
+<body>
+    <nav>
+        <a href="{{ url_for('index') }}">Home</a>
+        <a href="{{ url_for('images') }}">Images</a>
+        <a href="{{ url_for('about') }}">About</a>
+        <a href="{{ url_for('contact') }}">Contact</a>
+    </nav>
+    <section class="about-section">
+        <h1>About The Lost And Found WebApp</h1>
+        <p>
+            The Lost And Found WebApp is a community-driven platform designed to help people report and recover lost or found items. 
+            Our mission is to connect people and make it easier to return lost belongings to their rightful owners.
+        </p>
+        <h2>How It Works</h2>
+        <ul>
+            <li>Upload details and images of lost or found items.</li>
+            <li>Browse uploaded items to find your lost belongings.</li>
+            <li>Contact the finder or owner through the platform.</li>
+        </ul>
+        <h2>Our Values</h2>
+        <ul>
+            <li>Community</li>
+            <li>Trust</li>
+            <li>Transparency</li>
+            <li>Helpfulness</li>
+        </ul>
+        <p>
+            Thank you for being part of our community and helping others!
+        </p>
+    </section>
+</body>
+</html>

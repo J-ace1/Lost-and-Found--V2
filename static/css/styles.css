@@ -1,0 +1,441 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f8fb;
+    margin: 0;
+    padding: 0;
+    color: #222;
+}
+
+home{
+    background-image: url('/static/imgs/body.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+.navbar {
+    background-image: url('/static/imgs/img2.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    color: white;
+    padding: 1rem 2rem;
+    border-style: solid;
+    border: burlywood;
+    border-radius: 30px;
+}
+
+#hero {
+    background-image: url('/static/imgs/img1.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: rgb(249, 253, 253);
+    padding: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: #9661f8;
+    border-radius: 20px;
+    border-style: solid;
+}
+
+
+.search-bar {
+    display: flex;
+    gap: 0.5rem;
+    margin: 1rem 0;
+}
+
+
+.search-bar input[type="search"] {
+    padding: 0.7rem 1rem;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    min-width: 220px;
+    background: #fff;
+}
+
+
+.search-bar button {
+    padding: 0.7rem 1.2rem;
+    border-radius: 8px;
+    background: #9661f8;
+    color: #fff;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.search-bar button:hover {
+    background: #e9f79a;
+    color: #333;
+}
+
+.navbar a{
+    text-decoration: underline;
+    font-size: large;
+    font-weight: 600;
+    color: rgb(0, 5, 0);
+    
+}
+.navbar h1 {
+    font-size: 2rem;
+    color: rgb(37, 7, 7);
+}
+.nav-links{
+    display: flex;
+    gap: 3rem;
+}
+.nav-links a{
+    color: white;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.nav-links a:hover{
+    text-decoration: underline;
+}
+
+/* Feature section styling */
+#feature {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem 0;
+    background: #f8f9fa;
+}
+
+.fe-box {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 1.5rem 1rem;
+    text-align: center;
+    width: 200px;
+    transition: box-shadow 0.2s;
+}
+
+.fe-box:hover {
+    box-shadow: 0 4px 16px rgba(150,97,248,0.15);
+}
+
+.fe-box img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    background: #f0f0f0;
+}
+
+.fe-box h6 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+/*upload section */
+.upload-section {
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 2rem 2rem 1.5rem 2rem;
+    background: #42faf1;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(150,97,248,0.10);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.upload-section h2 {
+    margin-bottom: 1.5rem;
+    color: #9661f8;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.upload-section form {
+    width: 100%;
+}
+
+.upload-section label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.upload-section input[type="text"],
+.upload-section textarea,
+.upload-section select,
+.upload-section input[type="file"] {
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1.2rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    background: #f8f9fa;
+    transition: border-color 0.2s;
+}
+
+.upload-section input[type="text"]:focus,
+.upload-section textarea:focus,
+.upload-section select:focus {
+    border-color: #9661f8;
+    outline: none;
+}
+
+.upload-section textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.upload-section button[type="submit"] {
+    width: 100%;
+    padding: 0.9rem;
+    background: linear-gradient(90deg, #9661f8 60%, #e9f79a 100%);
+    color: #333;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.upload-section button[type="submit"]:hover {
+    background: linear-gradient(90deg, #c874f8 60%, #75fcd3 100%);
+    color: #fff;
+}
+
+/* Preview */
+#preview {
+    margin-top: 1rem;
+    max-width: 100%
+    border-radius  5px
+}
+
+footer {
+    background: #007bff;
+    color: #fff;
+    text-align: center;
+    padding: 18px 0;
+    margin-top: 60px;
+    font-size: 1em;
+    letter-spacing: 1px;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.04);
+}
+
+.footer-container {
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    flex-wrap: wrap;
+    max-width: 900px;
+    margin: 0 auto 1.5rem auto;
+}
+
+footer .col {
+    flex: 1 1 250px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 1.5rem 1rem;
+    box-shadow: 0 2px 12px rgba(150,97,248,0.10);
+    min-width: 220px;
+    text-align: left;
+}
+
+footer .logo {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 8px rgba(150,97,248,0.15);
+}
+
+footer h4 {
+    margin: 0.5rem 0 0.8rem 0;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #e9f79a;
+}
+
+footer p {
+    margin: 0.3rem 0;
+    font-size: 1rem;
+    color: #fff;
+}
+
+footer .icon {
+    display: flex;
+    gap: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+footer .icon i {
+    font-size: 1.5rem;
+    color: #e9f79a;
+    transition: color 0.2s;
+    cursor: pointer;
+}
+
+footer .icon i:hover {
+    color: #fff;
+}
+
+footer > p {
+    text-align: center;
+    margin-top: 1rem;
+    letter-spacing: 1px;
+}
+
+/* Hero section styling */
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(90deg, #e3f0ff 60%, #fff 100%);
+    padding: 60px 0 40px 0;
+    min-height: 350px;
+}
+
+.hero-content {
+    flex: 1 1 350px;
+    max-width: 500px;
+    padding: 0 32px;
+}
+
+.hero-content h1 {
+    font-size: 2.5em;
+    color: #007bff;
+    margin-bottom: 18px;
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    color: #333;
+    margin-bottom: 28px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background: #007bff;
+    color: #fff;
+    padding: 14px 32px;
+    border-radius: 6px;
+    font-size: 1.1em;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    transition: background 0.2s;
+}
+
+.hero-btn:hover {
+    background: #0056b3;
+}
+
+.hero-image {
+    flex: 1 1 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 32px;
+}
+
+.hero-image img {
+    max-width: 340px;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .features {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+    }
+    .hero {
+        flex-direction: column;
+        padding: 40px 0 20px 0;
+    }
+    .hero-content, .hero-image {
+        padding: 0 12px;
+    }
+    .upload-section {
+        padding: 24px 10px 20px 10px;
+    }
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Example for your hero section */
+section.hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(90deg, #e3f0ff 60%, #fff 100%);
+    padding: 60px 0 40px 0;
+    min-height: 350px;
+}
+
+.hero-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem 0;
+    background: #f8f9fa;
+}
+
+.features-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+    margin: 0 auto;
+}
+
+#upload-section {
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 2rem 2rem 1.5rem 2rem;
+    background: #42faf1;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(150,97,248,0.10);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
